@@ -8,7 +8,7 @@ favicon追加<br>
 ★DB<br>
 カレー＞アレルギーをtext型に変更<br>
 店舗情報＞定休日を追加<br>
-main_ingredient<br>
+main_ingredientのスペル修正？<br>
 <br>
 ★トップページ<br>
 <br>
